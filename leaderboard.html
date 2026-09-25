@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>MCSR Ranked</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <div class="app">
+        <main class="leaderboard-page">
+            <header class="leaderboards-header">
+                <div class="header-copy">
+                    <h1>Leaderboards</h1>
+                    <p>See how your rank against the best.</p>
+                </div>
+
+                <button class="global-toggle" type="button" aria-label="Select region">
+                    <span class="global-dot">◉</span>
+                    <span>Global</span>
+                </button>
+            </header>
+
+            <section class="podium" aria-label="Top players leaderboard">
+                <article class="podium-card podium-second">
+                    <div class="podium-rank">2</div>
+                    <div class="podium-avatar avatar-silver">
+                        <img src="Images/players/hackingnoises.png" alt="hackingnoises profile" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="mini-avatar face-mint" style="display:none;"></div>
+                    </div>
+                    <div class="podium-name">hackingnoises</div>
+                    <div class="podium-elo">2208 Elo</div>
+                    <div class="podium-badge">W</div>
+                </article>
+
+                <article class="podium-card podium-first">
+                    <div class="podium-rank">1</div>
+                    <div class="podium-avatar avatar-gold">
+                        <img src="Images/players/edcr.png" alt="edcr profile" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="mini-avatar face-gold" style="display:none;"></div>
+                    </div>
+                    <div class="podium-name">edcr</div>
+                    <div class="podium-elo">2349 Elo</div>
+                    <div class="podium-badge">W</div>
+                </article>
+
+                <article class="podium-card podium-third">
+                    <div class="podium-rank">3</div>
+                    <div class="podium-avatar avatar-bronze">
+                        <img src="Images/players/lowkey.png" alt="lowk3y_ profile" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <div class="mini-avatar face-bronze" style="display:none;"></div>
+                    </div>
+                    <div class="podium-name">lowk3y_</div>
+                    <div class="podium-elo">2147 Elo</div>
+                    <div class="podium-badge">W</div>
+                </article>
+            </section>
+
+            <section class="leaderboard-table" aria-label="Full leaderboard table">
+                <div class="table-head">
+                    <span>#</span>
+                    <span>Player</span>
+                    <span>Elo</span>
+                </div>
+
+                <div class="table-row highlight">
+                    <span class="rank">1</span>
+                    <div class="player-cell">
+                        <img class="country-flag" src="Images/Flag/UK.svg" alt="UK flag">
+                        <span>edcr</span>
+                    </div>
+                    <span class="score">2349</span>
+                </div>
+
+                <div class="table-row">
+                    <span class="rank">2</span>
+                    <div class="player-cell">
+                        <img class="country-flag" src="Images/Flag/Hong Kong.svg" alt="Hong Kong flag">
+                        <span>hackingnoises</span>
+                    </div>
+                    <span class="score">2208</span>
+                </div>
+
+                <div class="table-row">
+                    <span class="rank">3</span>
+                    <div class="player-cell">
+                        <img class="country-flag" src="Images/Flag/USA.svg" alt="USA flag">
+                        <span>lowk3y_</span>
+                    </div>
+                    <span class="score">2147</span>
+                </div>
+
+                <div class="table-row">
+                    <span class="rank">4</span>
+                    <div class="player-cell">
+                        <img class="country-flag" src="Images/Flag/Australia.svg" alt="Australia flag">
+                        <span>BlazeMind</span>
+                    </div>
+                    <span class="score">2138</span>
+                </div>
+
+                <div class="table-row">
+                    <span class="rank">5</span>
+                    <div class="player-cell">
+                        <img class="country-flag" src="Images/Flag/USA.svg" alt="USA flag">
+                        <span>Infume</span>
+                    </div>
+                    <span class="score">2108</span>
+                </div>
+
+                <div class="table-row">
+                    <span class="rank">6</span>
+                    <div class="player-cell">
+                        <img class="country-flag" src="Images/Flag/USA.svg" alt="USA flag">
+                        <span>Feinberg</span>
+                    </div>
+                    <span class="score">2075</span>
+                </div>
+
+                <div class="table-row">
+                    <span class="rank">7</span>
+                    <div class="player-cell">
+                        <img class="country-flag" src="Images/Flag/Turkey.svg" alt="Turkey flag">
+                        <span>Anocboyy</span>
+                    </div>
+                    <span class="score">2064</span>
+                </div>
+            </section>
+        </main>
+
+        <div data-component="nav-bar"></div>
+    </div>
+
+    <script src="JS/components.js" defer></script>
+</body>
+</html>
