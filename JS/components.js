@@ -1,3 +1,44 @@
+function populateCommunityPost(container) {
+	const post = container.dataset;
+	const setText = (selector, value) => {
+		container.querySelector(selector).textContent = value || "";
+	};
+
+	const avatar = container.querySelector(".user-avatar");
+	const avatarImage = avatar.querySelector("img");
+	if (/^avatar-[1-3]$/.test(post.avatarStyle || "")) {
+		avatar.classList.add(post.avatarStyle);
+	}
+	avatarImage.src = post.avatar;
+	avatarImage.alt = `${post.author} profile picture`;
+
+	setText("[data-post-author]", post.author);
+	setText("[data-post-rank]", post.rank);
+	setText("[data-post-time]", post.time);
+	setText("[data-post-category]", post.category);
+	setText("[data-post-text]", post.text);
+	setText("[data-post-likes]", post.likes);
+	setText("[data-post-reactions]", post.reactions);
+	setText("[data-post-comments]", post.comments);
+
+	const runCard = container.querySelector("[data-post-run]");
+	if (!post.runName || !post.runImage) {
+		runCard.remove();
+		return;
+	}
+
+	const runVisual = runCard.querySelector(".run-visual");
+	const runImage = runVisual.querySelector("img");
+	runCard.classList.toggle("run-card-dark", post.runTheme === "dark");
+	runVisual.classList.toggle("run-visual-dark", post.runTheme === "dark");
+	runImage.src = post.runImage;
+	runImage.alt = post.runAlt || `${post.runName} run screenshot`;
+	setText("[data-run-name]", post.runName);
+	setText("[data-run-time]", post.runTime);
+	setText("[data-run-elo]", post.runElo);
+	setText("[data-run-change]", post.runChange);
+}
+
 document.addEventListener("DOMContentLoaded", () => {
 	document.querySelectorAll("[data-component]").forEach(async (container) => {
 		const componentName = container.dataset.component;
@@ -38,6 +79,9 @@ document.addEventListener("DOMContentLoaded", () => {
 			}
 
 			container.innerHTML = await response.text();
+			if (componentName === "community-post") {
+				populateCommunityPost(container);
+			}
 		} catch (error) {
 			container.innerHTML = fallbackHtml[componentName] || "";
 			console.warn(`Falling back to inline ${componentName} HTML:`, error);
