@@ -424,6 +424,21 @@ body {
     margin-bottom: 18px;
 }
 
+.leaderboard-season {
+    display: inline-block;
+    margin-left: 5px;
+    color: #b7bdc4;
+}
+
+.leaderboard-message {
+    margin: 12px 0;
+    padding: 12px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 8px;
+    color: #c4c9ce;
+    font: 12px/1.5 Arial, sans-serif;
+}
+
 .rank-ladder {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -559,6 +574,12 @@ body {
     height: 100%;
     object-fit: cover;
     display: block;
+}
+
+.podium-initial {
+    color: #141414;
+    font: 700 20px Arial, sans-serif;
+    text-transform: uppercase;
 }
 
 .avatar-gold {
@@ -732,6 +753,61 @@ body {
     padding: 10px 14px;
     cursor: pointer;
     box-shadow: inset 0 0 0 1px rgba(255,255,255,.2);
+}
+
+.create-post-form {
+    display: grid;
+    gap: 8px;
+    margin: 0 0 14px;
+    padding: 14px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 10px;
+    background: rgba(19, 22, 26, 0.9);
+    color: #e8eaed;
+    font: 12px Arial, sans-serif;
+}
+
+.create-post-form[hidden] {
+    display: none;
+}
+
+.create-post-form input,
+.create-post-form textarea {
+    box-sizing: border-box;
+    width: 100%;
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: 6px;
+    padding: 9px 10px;
+    background: #111519;
+    color: #f1f1f1;
+    font: 14px Arial, sans-serif;
+}
+
+.create-post-form textarea {
+    resize: vertical;
+}
+
+.create-post-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 36px;
+}
+
+.post-form-feedback,
+.community-feed-status {
+    color: #c4c9ce;
+    font: 12px/1.5 Arial, sans-serif;
+}
+
+.create-post-form button:disabled {
+    cursor: wait;
+    opacity: .65;
+}
+
+.community-feed-status:empty {
+    display: none;
 }
 
 .community-filters {

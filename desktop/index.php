@@ -15,17 +15,17 @@
 <body class="desktop-body">
     <div class="desktop-shell">
         <header class="desktop-topbar">
-            <a class="desktop-brand" href="index.html" aria-label="MCSR Ranked home">
+            <a class="desktop-brand" href="index.php" aria-label="MCSR Ranked home">
                 <span>RANK</span>
                 <span>ED</span>
             </a>
 
             <nav class="desktop-nav" aria-label="Main desktop navigation">
-                <a class="desktop-nav-item active" href="index.html">Home</a>
-                <a class="desktop-nav-item" href="leaderboard.html">Leaderboard</a>
-                <a class="desktop-nav-item" href="live.html">Live</a>
-                <a class="desktop-nav-item" href="community.html">Community</a>
-                <a class="desktop-nav-item" href="profile.html">Profile</a>
+                <a class="desktop-nav-item active" href="index.php">Home</a>
+                <a class="desktop-nav-item" href="leaderboard.php">Leaderboard</a>
+                <a class="desktop-nav-item" href="live.php">Live</a>
+                <a class="desktop-nav-item" href="community.php">Community</a>
+                <a class="desktop-nav-item" href="profile.php">Profile</a>
             </nav>
 
             <button class="desktop-search" type="button" aria-label="Search">
@@ -59,7 +59,7 @@
                 <div class="desktop-leaderboard">
                     <div class="section-header">
                         <span>Top Players</span>
-                        <a href="../leaderboard.html">View All</a>
+                        <a href="../leaderboard.php">View All</a>
                     </div>
 
                     <div class="table-header">

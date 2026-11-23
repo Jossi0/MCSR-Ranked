@@ -55,7 +55,7 @@
 
             <div class="section-header">
                 <span>Top Players</span>
-                <a href="leaderboard.html">View All</a>
+                <a href="leaderboard.php">View All</a>
             </div>
 
             <div class="table-header">
